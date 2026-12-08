@@ -29,9 +29,9 @@
         Margin="18,10,14,10"
         Visibility="Collapsed"
         Loaded="NewVersionBlock_Loaded">
-      <Paragraph>
+      <Paragraph TextAlignment="Center">
         A new version of AMS2CM is available for download on
-        <Hyperlink NavigateUri="https://www.racedepartment.com/downloads/automobilista-2-content-manager.59727/">RaceDepartment</Hyperlink> .
+        <Hyperlink NavigateUri="https://www.overtake.gg/downloads/automobilista-2-content-manager.59727/">OverTake.gg</Hyperlink>
       </Paragraph>
     </RichTextBlock>
     <SymbolIcon Grid.Row="1"
